@@ -104,8 +104,7 @@ me = {
 
 <p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
 
-<p align="center">
-📧 <a href="mailto:agarwalbhargavi07@gmail.com">agarwalbhargavi07@gmail.com</a> &nbsp;·&nbsp; 📞 +91 8858058555
-</p>
+
+
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7EB3,100:8E78FF&height=100&section=footer&text=I%20build%20things%20that%20work%2C%20then%20make%20them%20work%20better.&fontSize=22&fontColor=FFFFFF&fontAlignY=60" width="100%" alt="I build things that work, then make them work better." /></p>
