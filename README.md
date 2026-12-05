@@ -67,7 +67,7 @@ me = {
 <td width="33%" valign="top" align="center">
 <a href="https://codeforces.com/profile/agarwalbhargavii"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="48" alt="Codeforces logo" /></a><br /><br />
 <a href="https://codeforces.com/profile/agarwalbhargavii"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge" alt="Codeforces" /></a>
-<p><b>Pupil</b><br />Peak rating TBC</p>
+<p><b>Pupil</b><br />Peak rating 1257</p>
 </td>
 </tr>
 </table>
