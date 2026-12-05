@@ -47,6 +47,33 @@ me = {
 </tr>
 </table>
 
+## 🏆 competitive programming
+
+<table>
+<tr>
+<td colspan="3"><img src="https://capsule-render.vercel.app/api?type=rect&color=ffffff00&height=1" width="1400" height="1" alt="" /></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://leetcode.com/u/BhargaviAgarwal/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="48" alt="LeetCode logo" /></a><br /><br />
+<a href="https://leetcode.com/u/BhargaviAgarwal/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge" alt="LeetCode" /></a>
+<p><b>Peak rating 1616</b><br />Top 22.55%</p>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://www.codechef.com/users/a_b_12"><img src="https://cdn.simpleicons.org/codechef/5B4638" height="48" alt="CodeChef logo" /></a><br /><br />
+<a href="https://www.codechef.com/users/a_b_12"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge" alt="CodeChef" /></a>
+<p><b>2★</b><br />Peak rating 1450</p>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://codeforces.com/profile/agarwalbhargavii"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="48" alt="Codeforces logo" /></a><br /><br />
+<a href="https://codeforces.com/profile/agarwalbhargavii"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge" alt="Codeforces" /></a>
+<p><b>Pupil</b><br />Peak rating TBC</p>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Active in live contests on all three platforms.</sub></p>
+
 ## 🚀 projects
 
 <table>
@@ -103,8 +130,6 @@ me = {
 </p>
 
 <p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
-
-
 
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7EB3,100:8E78FF&height=100&section=footer&text=I%20build%20things%20that%20work%2C%20then%20make%20them%20work%20better.&fontSize=22&fontColor=FFFFFF&fontAlignY=60" width="100%" alt="I build things that work, then make them work better." /></p>
